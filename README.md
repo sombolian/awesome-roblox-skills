@@ -10,7 +10,7 @@
 
 Maintained by **[Dev District](https://devdistrict.xyz)**, tools for Roblox creators. Join the community: [discord.gg/vb6ccYmbEn](https://discord.gg/vb6ccYmbEn)
 
-**70 skills listed** · Updated 2026-12-17 · Every entry links to the original repo and credits its author. We don't copy or re-host anyone's code. Go star the original.
+**71 skills listed** · Updated 2026-12-19 · Every entry links to the original repo and credits its author. We don't copy or re-host anyone's code. Go star the original.
 
 > **Built a Roblox skill? Get it listed.** Submit it in the [Dev District Discord](https://discord.gg/vb6ccYmbEn). Approved skills get added with full credit to you, plus early access to new tools and private Pro skills that never hit GitHub.
 
@@ -18,7 +18,7 @@ Maintained by **[Dev District](https://devdistrict.xyz)**, tools for Roblox crea
 
 - [All-in-One Bundles](#all-in-one-bundles) (29)
 - [UI](#ui) (3)
-- [VFX](#vfx) (1)
+- [VFX](#vfx) (2)
 - [Blender & 3D Assets](#blender-3d-assets) (7)
 - [Animation](#animation) (4)
 - [Audio & Sound](#audio-sound) (1)
@@ -70,6 +70,7 @@ Maintained by **[Dev District](https://devdistrict.xyz)**, tools for Roblox crea
 
 ## VFX
 
+- [virality-skills](https://github.com/Intelfy-Co/virality-skills) by [@Intelfy-Co](https://github.com/Intelfy-Co) ★620: Search Intelfy's free VFX library, preview effects, and integrate native 3D models or flipbooks into Roblox Studio or a Rojo project.
 - [roblox-vfx-skills-grokED](https://github.com/aqui6615-oss/roblox-vfx-skills-grokED) by [@aqui6615-oss](https://github.com/aqui6615-oss) ★1: Agent skill for creating one Roblox VFX ability at a time. Install it from the v1 release.
 
 ## Blender & 3D Assets
@@ -105,7 +106,7 @@ Maintained by **[Dev District](https://devdistrict.xyz)**, tools for Roblox crea
 
 ## Thumbnails & Icons
 
-- [virality-skills](https://github.com/Intelfy-Co/virality-skills) by [@Intelfy-Co](https://github.com/Intelfy-Co) ★578: Agent skills for making games people click on, built on Intelfy's free game data API. First up: Roblox thumbnails and icons from what the top games in your niche do.
+- [virality-skills](https://github.com/Intelfy-Co/virality-skills) by [@Intelfy-Co](https://github.com/Intelfy-Co) ★620: Agent skills for Roblox thumbnails, icons, UI, gameplay progression and VFX, built on Intelfy's free APIs.
 - [robloxificator](https://github.com/humiditybusinessemail-prog/robloxificator) by [@humiditybusinessemail-prog](https://github.com/humiditybusinessemail-prog): Generate better roblox  Icon/thumbnails with my skill!
 
 ## MCP & Developer Tools

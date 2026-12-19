@@ -585,8 +585,8 @@
   {
     "name": "Intelfy-Co/virality-skills",
     "url": "https://github.com/Intelfy-Co/virality-skills",
-    "desc": "Agent skills for making games people click on, built on Intelfy's free game data API. First up: Roblox thumbnails and icons from what the top games in your niche do.",
-    "stars": 578,
+    "desc": "Agent skills for Roblox thumbnails, icons, UI, gameplay progression and VFX, built on Intelfy's free APIs.",
+    "stars": 620,
     "lang": "Python",
     "created": "2026-12-11",
     "topics": "agent-skills, claude-code, gemini, roblox, thumbnails",
@@ -768,5 +768,16 @@
     "topics": "",
     "author": "lazyboy1234",
     "category": "Studio & Luau"
+  },
+  {
+    "name": "Intelfy-Co/virality-skills",
+    "url": "https://github.com/Intelfy-Co/virality-skills",
+    "desc": "Search Intelfy's free VFX library, preview effects, and integrate native 3D models or flipbooks into Roblox Studio or a Rojo project.",
+    "stars": 620,
+    "lang": "Python",
+    "created": "2026-12-11",
+    "topics": "agent-skills, claude-code, gemini, roblox, thumbnails, vfx",
+    "author": "Intelfy-Co",
+    "category": "VFX"
   }
 ]
